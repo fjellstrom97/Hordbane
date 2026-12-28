@@ -1,6 +1,6 @@
 # Hordbane
 
-Ett hack-and-slash med tjugo hjältar, för Windows. Senaste version: 0.38.
+Ett hack-and-slash med tjugo hjältar, för Windows. Senaste version: 0.38.1.
 
 1. Ladda ner [Hordbane-Windows.zip](https://github.com/fjellstrom97/Hordbane/raw/main/Hordbane-Windows.zip).
 2. Packa upp den, till exempel i Dokument.
