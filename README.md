@@ -1,6 +1,6 @@
 # Hordbane
 
-Ett hack-and-slash med tjugo hjältar, för Windows. Senaste version: 0.59.
+Ett hack-and-slash med tjugo hjältar, för Windows. Senaste version: 0.60.
 
 1. Ladda ner [Hordbane-Windows.zip](https://github.com/fjellstrom97/Hordbane/raw/main/Hordbane-Windows.zip).
 2. Packa upp den, till exempel i Dokument.
@@ -8,4 +8,4 @@ Ett hack-and-slash med tjugo hjältar, för Windows. Senaste version: 0.59.
 
 Nya versioner hämtas med knappen Sök efter uppdatering i launchern.
 
-Kommentatorn Rick Ruins röst är AI-genererad med [elevenlabs.io](https://elevenlabs.io).
+Rösterna till kommentatorn Rick Ruin och Knokk är AI-genererade med [elevenlabs.io](https://elevenlabs.io).
